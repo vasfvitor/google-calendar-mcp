@@ -569,30 +569,30 @@ export class ToolRegistry {
       schema: ToolSchemas['get-event'],
       handler: GetEventHandler
     },
-    {
-      name: "list-colors",
-      description: "List available color IDs and their meanings for calendar events",
-      schema: ToolSchemas['list-colors'],
-      handler: ListColorsHandler
-    },
-    {
-      name: "create-event",
-      description: "Create a new calendar event.",
-      schema: ToolSchemas['create-event'],
-      handler: CreateEventHandler
-    },
-    {
-      name: "update-event",
-      description: "Update an existing calendar event with recurring event modification scope support.",
-      schema: ToolSchemas['update-event'],
-      handler: UpdateEventHandler
-    },
-    {
-      name: "delete-event",
-      description: "Delete a calendar event.",
-      schema: ToolSchemas['delete-event'],
-      handler: DeleteEventHandler
-    },
+    // {
+    //   name: "list-colors",
+    //   description: "List available color IDs and their meanings for calendar events",
+    //   schema: ToolSchemas['list-colors'],
+    //   handler: ListColorsHandler
+    // },
+    // {
+    //   name: "create-event",
+    //   description: "Create a new calendar event.",
+    //   schema: ToolSchemas['create-event'],
+    //   handler: CreateEventHandler
+    // },
+    // {
+    //   name: "update-event",
+    //   description: "Update an existing calendar event with recurring event modification scope support.",
+    //   schema: ToolSchemas['update-event'],
+    //   handler: UpdateEventHandler
+    // },
+    // {
+    //   name: "delete-event",
+    //   description: "Delete a calendar event.",
+    //   schema: ToolSchemas['delete-event'],
+    //   handler: DeleteEventHandler
+    // },
     {
       name: "get-freebusy",
       description: "Query free/busy information for calendars. Note: Time range is limited to a maximum of 3 months between timeMin and timeMax.",
